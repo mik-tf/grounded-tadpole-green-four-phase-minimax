@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.lake/
+build/
+*.aux
+*.log
+_ChallengeMatch.lean
+code/cert_O0
+code/cert_O2
+code/cert_ubsan
+code/disasm_*.txt

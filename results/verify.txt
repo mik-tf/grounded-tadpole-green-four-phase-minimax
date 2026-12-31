@@ -1,0 +1,24 @@
+1. Symbolic SymPy verification of all 4 branches & KKT duals:
+   [OK] General 5x5 inverse & Schur reduction L_sym * G_full == I_5
+   [OK] Exact matrix remainder identity H - G + G D G == G D H D G
+   [OK] Branch 1 (0 < M <= 1/8): S1=3/(1+3M), Kp=(4/9,25/36,1,25/36,1/9)
+   [OK] Branch 2 (1/8 <= M <= 3/2): all diagonals & Hadamard-square KKT identities
+   [OK] Branch 3 (3/2 <= M <= M3): circulant Schur, SK=-F'(q), Kp=(1,1,1,1,1/4)
+   [OK] Branch 4 (M >= M3): K4 * p4 == 1 mod (F(q)=h/(h^2-1)) & 4*F^2 > SK
+   [OK] Switch ties: M1=1/8 (S*=24/11), M2=3/2 (S*=34/45), M3 (2*q0^3+9*q0^2+4*q0-6=0, S*=2/3)
+
+2. 50-digit mpmath & NumPy FP64 verification across all 4 phases:
+   q0 = 0.595741251714363038632556003689
+   M3 = 1.88296500685745215453022401476
+   Max 50-digit mpmath residual across 18 M-points: 1.06911e-50
+   Max FP64 NumPy residual across 18 M-points:     < 1e-14 (PASS)
+   S*(2.0) = 0.64903553079873873668
+
+3. Random feasible-budget optimality & uniqueness stress test (12,000+ points):
+   Total feasible trials tested: 12534
+   0 violations; min (max G_ii - S*) / ||w - w*||^2 = 5.660865e-03
+   Max quadratic remainder bound slack error: 0.00e+00
+
+4. Wrote boundary scan receipt: results/boundary_scan.txt
+
+ALL VERIFY CHECKS PASSED.

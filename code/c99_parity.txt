@@ -1,0 +1,14 @@
+[OK] Phase 1: 5 exact rational checkpoints, tie at M1=1/8 (S*=24/11)
+[OK] Phase 2: 6 exact rational checkpoints, ties at M1=1/8 (24/11) and M2=3/2 (34/45)
+[OK] Phase 3: 4 checkpoints + rational q0 bracket [0.595741251, 0.595741252]
+[OK] Phase 4: 4 rational-q + 14-step bisected-h checkpoints (|G44-F(q)| < 6.25e-4, |Kp-1| < 6.25e-4, p>0)
+ALL C99 EXACT RATIONAL CHECKS PASSED.
+C99Parity: -O0 == -O2 == UBSan (SHA-256=802ccd40d6b3358a433764fce0e30ac04f818d35bcf859bafb4e37af2461d0c5)
+FMA=0 (O0=0, O2=0)
+[SELFTEST] Unsabotaged control: PASS (exit 0)
+[SELFTEST] Sabotaged mutant corrupt_m1_switch        -> REJECTED (code 12)
+[SELFTEST] Sabotaged mutant corrupt_branch2_y        -> REJECTED (code 21)
+[SELFTEST] Sabotaged mutant corrupt_branch3_z        -> REJECTED (code 31)
+[SELFTEST] Sabotaged mutant corrupt_kkt_multiplier   -> REJECTED (code 13)
+[SELFTEST] Sabotaged mutant corrupt_branch4_p4       -> REJECTED (code 44)
+[SELFTEST] Control PASS and all 5 sabotaged mutants REJECTED.

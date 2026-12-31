@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "e0332283602ea64073a23d8df3320d08a3d2196c3991f1415c6d4d22af279a75",
+  "lines": 135,
+  "theorems": [
+    "TadpoleMinimax.tadpole_inv_right",
+    "TadpoleMinimax.matrix_remainder_identity",
+    "TadpoleMinimax.kkt_global_minimax_sufficient",
+    "TadpoleMinimax.phase1_optimal_unique",
+    "TadpoleMinimax.phase2_optimal_unique",
+    "TadpoleMinimax.phase3_optimal_unique",
+    "TadpoleMinimax.phase4_optimal_unique"
+  ],
+  "modules": [
+    "TadpoleMinimax"
+  ],
+  "axioms": {
+    "TadpoleMinimax.tadpole_inv_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TadpoleMinimax.matrix_remainder_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TadpoleMinimax.kkt_global_minimax_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TadpoleMinimax.phase1_optimal_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TadpoleMinimax.phase2_optimal_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TadpoleMinimax.phase3_optimal_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TadpoleMinimax.phase4_optimal_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

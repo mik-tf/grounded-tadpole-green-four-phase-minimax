@@ -1,0 +1,15 @@
+Lean 4 Formal Verification Record
+Toolchain: leanprover/lean4:v4.36.0
+Mathlib: v4.36.0
+Build status: Build completed successfully (6380 jobs), 0 sorry, 0 axioms added
+Kernel replay: leanchecker --fresh TadpoleMinimax -> LEANCHECKER_OK (exit 0)
+Challenge file: lean/Challenge.lean (135 lines, SHA-256 e0332283602ea64073a23d8df3320d08a3d2196c3991f1415c6d4d22af279a75)
+
+#print axioms verification (AxiomsCheck.lean):
+'TadpoleMinimax.tadpole_inv_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.matrix_remainder_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.kkt_global_minimax_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase1_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase2_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase3_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase4_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

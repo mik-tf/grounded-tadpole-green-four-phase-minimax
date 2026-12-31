@@ -1,0 +1,9 @@
+import TadpoleMinimax
+
+#print axioms TadpoleMinimax.tadpole_inv_right
+#print axioms TadpoleMinimax.matrix_remainder_identity
+#print axioms TadpoleMinimax.kkt_global_minimax_sufficient
+#print axioms TadpoleMinimax.phase1_optimal_unique
+#print axioms TadpoleMinimax.phase2_optimal_unique
+#print axioms TadpoleMinimax.phase3_optimal_unique
+#print axioms TadpoleMinimax.phase4_optimal_unique

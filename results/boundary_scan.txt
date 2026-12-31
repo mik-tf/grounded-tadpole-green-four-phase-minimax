@@ -1,0 +1,15 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+Theorem: Four-phase minimax on grounded C4+P1 tadpole across M > 0 and KKT dual optimality.
+
+## Tested Hypothesis Boundaries and Edge Cases
+1. Boundary M -> 0+ (unperturbed grounded tadpole L0^-1):
+   diag(L0^-1) = [2.0, 2.75, 3.0, 2.75, 1.0], max = 3.000000000000 (Theorem 1 limit S*(0+) = 3).
+2a. Switch M1 = 1/8 (S* = 24/11): Phase 1 (A=[2], S=2.1818229422) -> Phase 2 (A=[1, 2, 3], S=2.1818145103); continuous tie verified.
+2b. Switch M2 = 3/2 (S* = 34/45): Phase 2 (A=[1, 2, 3], S=0.7555558607) -> Phase 3 (A=[0, 1, 2, 3], S=0.7555552825); continuous tie verified.
+2c. Switch M3 = 4q0 - 1/2 (S* = 2/3): Phase 3 (A=[0, 1, 2, 3], S=0.6666668643) -> Phase 4 (A=[0, 1, 2, 3, 4], S=0.6666665107); continuous tie verified.
+3. Asymptotic boundary M = 10000: Phase 4, M*S*(M) = 4.99450854 -> 5.0 (equipartition regime).
+4. Hypothesis boundary (grounding removal): lambda_min(L_ungrounded) = 2.416e-16 (singular; grounding edge is necessary for L0 > 0).
+5. Hypothesis boundary (nonnegativity w >= 0): infeasible w=(0,0,0.2,0,-0.1) gives max G_ii=2.020548 < S*(0.1)=2.307692, confirming w >= 0 is essential.
+6. Symmetry-breaking perturbations (breaking w1 = w3) strictly increase max G_ii across Phases 1-4.
+
+Status: PASS (all theorem/lemma hypothesis boundaries and edge regimes verified)

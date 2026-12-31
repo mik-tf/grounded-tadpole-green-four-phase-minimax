@@ -1,0 +1,33 @@
+{
+  "title": "Exact Four-Phase Water-Filling Minimax of the Grounded Laplacian Green Diagonal on the Tadpole Graph",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/grounded-tadpole-green-four-phase-minimax",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We compute the exact piecewise-algebraic minimax curve S*(M) minimizing max_v ((L0 + diag(w))^{-1})_{vv} over nonnegative potentials sum w_v = M on the grounded C4+P1 tadpole graph. The unique symmetric minimizer traverses four exact phases separated at M1 = 1/8, M2 = 3/2, and M3 = 4 q0 - 1/2, certified globally via Hadamard-square KKT multipliers.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "grounded Laplacian",
+    "Green's function",
+    "minimax optimization",
+    "M-matrices",
+    "Hadamard square",
+    "water-filling",
+    "tadpole graph",
+    "Lean 4 formalization"
+  ],
+  "language": "eng"
+}

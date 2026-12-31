@@ -1,0 +1,7 @@
+'TadpoleMinimax.tadpole_inv_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.matrix_remainder_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.kkt_global_minimax_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase1_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase2_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase3_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TadpoleMinimax.phase4_optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
