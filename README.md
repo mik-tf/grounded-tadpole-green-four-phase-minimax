@@ -6,7 +6,9 @@ $$S^*(M) := \min_{w \ge 0,\; \sum_{v=0}^4 w_v = M} \max_{0 \le v \le 4} \left((L
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822636](https://doi.org/10.5281/zenodo.25822636))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822636.svg)](https://doi.org/10.5281/zenodo.25822636)
 
 ## Main results
 

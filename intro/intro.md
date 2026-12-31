@@ -2,7 +2,7 @@
 title: "How a Five-Node Network Splits a Budget: Four Phases of Water-Filling on the Tadpole Graph"
 description: "A plain-language introduction to the exact four-phase minimax water-filling curve on a five-vertex cycle-plus-tail network attached to ground."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Four phases of water-filling on the tadpole graph"
 
 **Keywords.** Electrical networks; grounded Laplacian; minimax allocation; water-filling; tadpole graph.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822636](https://doi.org/10.5281/zenodo.25822636). This text is licensed under CC BY 4.0.*
 
 # The five-node tadpole network {#sec.network}
 

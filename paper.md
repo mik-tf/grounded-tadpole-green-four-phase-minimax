@@ -2,7 +2,7 @@
 title: "Exact Four-Phase Water-Filling Minimax of the Grounded Laplacian Green Diagonal on the Tadpole Graph"
 description: "We compute the exact piecewise-algebraic minimax curve S*(M) minimizing max_v ((L0 + diag(w))^{-1})_{vv} over nonnegative potentials sum w_v = M on the grounded C4+P1 tadpole graph. The unique symmetric minimizer traverses four exact phases separated at M1 = 1/8, M2 = 3/2, and M3 = 4 q0 - 1/2, certified globally via Hadamard-square KKT multipliers."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 05C50 (primary); 15B48, 90C47, 90C46 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822636](https://doi.org/10.5281/zenodo.25822636). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -508,7 +508,7 @@ We have determined the exact minimax curve $S^*(M)$ for the maximum diagonal of 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/grounded-tadpole-green-four-phase-minimax; the archived DOI is added in version 1.0.1. All Lean 4 proof sources (`lean/`), the zero-libm C99 rational certifier (`code/certify_tadpole_minimax.c`), the symbolic and 50-digit Python verification suite (`code/verify.py`), figure scripts, and SHA-256 verification outputs (`results/`) are released under the MIT license.
+The code and data are archived at https://github.com/mik-tf/grounded-tadpole-green-four-phase-minimax (DOI: 10.5281/zenodo.25822636). All Lean 4 proof sources (`lean/`), the zero-libm C99 rational certifier (`code/certify_tadpole_minimax.c`), the symbolic and 50-digit Python verification suite (`code/verify.py`), figure scripts, and SHA-256 verification outputs (`results/`) are released under the MIT license.
 
 # Acknowledgements {#sec.ack .unnumbered}
 
